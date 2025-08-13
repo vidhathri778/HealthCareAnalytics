@@ -1,0 +1,7 @@
+fhirclient
+spacy
+spacy-transformers
+transformers
+torch
+streamlit
+python -m spacy download en_core_web_trf
